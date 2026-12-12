@@ -1,0 +1,14 @@
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.DS_Store
+*.tmp
+*.temp
+*.log
+.env
+.env.*
+!.env.example
+/data/googleplaystore.csv
+/data/googleplaystore_user_reviews.csv
