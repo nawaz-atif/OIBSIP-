@@ -1,0 +1,10 @@
+pandas>=2.2
+numpy>=1.26
+matplotlib>=3.8
+seaborn>=0.13
+nltk>=3.9
+pyspellchecker>=0.8.2
+scikit-learn>=1.4
+jupyter>=1.0
+ipykernel>=6.29
+ipython>=8.22
